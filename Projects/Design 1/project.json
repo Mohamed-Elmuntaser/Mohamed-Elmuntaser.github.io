@@ -1,0 +1,56 @@
+{
+  "id": "design-01",
+  "number": 1,
+  "category": "design",
+  "title": "Mosque Design",
+  "title_ar": "تصميم مسجد",
+  "location": "Makkah",
+  "area": "14,530 m²",
+  "description": "A contemporary mosque planned around a clear and welcoming worship experience. The design balances the prayer hall, supporting spaces and the surrounding site, using calm proportions, controlled natural light and a restrained material language to create an atmosphere suited to reflection. The landscape and building form are treated as one composition, supporting privacy and a graceful transition between the public approach and the prayer spaces.",
+  "description_ar": "تصميم مسجد معاصر يوازن بين وضوح التكوين المعماري وهدوء التجربة الروحانية. يركز المشروع على تنظيم قاعة الصلاة والفراغات المساندة وعلاقتها بالموقع المحيط، مع توظيف الضوء الطبيعي والنسب المتزنة والخامات الهادئة لخلق بيئة مناسبة للسكينة والتأمل. كما عولجت العلاقة بين المبنى والتنسيق الخارجي بما يعزز الخصوصية وسهولة الوصول.",
+  "gallery": [
+    {
+      "src": "projects/design-01/images/s010_01.webp",
+      "slide": 10,
+      "caption_en": "Architectural floor plan showing the functional layout and spatial relationships.",
+      "caption_ar": "مخطط معماري يوضح التوزيع الوظيفي والعلاقات بين الفراغات."
+    },
+    {
+      "src": "projects/design-01/images/s011_01.webp",
+      "slide": 11,
+      "caption_en": "Three-dimensional architectural view illustrating the project’s form and visual character.",
+      "caption_ar": "منظور معماري ثلاثي الأبعاد يوضح التكوين والشخصية البصرية للمشروع."
+    },
+    {
+      "src": "projects/design-01/images/s012_01.webp",
+      "slide": 12,
+      "caption_en": "Three-dimensional architectural view illustrating the project’s form and visual character.",
+      "caption_ar": "منظور معماري ثلاثي الأبعاد يوضح التكوين والشخصية البصرية للمشروع."
+    },
+    {
+      "src": "projects/design-01/images/s013_01.webp",
+      "slide": 13,
+      "caption_en": "Three-dimensional architectural view illustrating the project’s form and visual character.",
+      "caption_ar": "منظور معماري ثلاثي الأبعاد يوضح التكوين والشخصية البصرية للمشروع."
+    },
+    {
+      "src": "projects/design-01/images/s014_01.webp",
+      "slide": 14,
+      "caption_en": "Three-dimensional architectural view illustrating the project’s form and visual character.",
+      "caption_ar": "منظور معماري ثلاثي الأبعاد يوضح التكوين والشخصية البصرية للمشروع."
+    },
+    {
+      "src": "projects/design-01/images/s015_01.webp",
+      "slide": 15,
+      "caption_en": "Three-dimensional architectural view illustrating the project’s form and visual character.",
+      "caption_ar": "منظور معماري ثلاثي الأبعاد يوضح التكوين والشخصية البصرية للمشروع."
+    }
+  ],
+  "source_slides": [
+    8,
+    15
+  ],
+  "status": "Design portfolio",
+  "notes": "",
+  "gallery_count": 6
+}
