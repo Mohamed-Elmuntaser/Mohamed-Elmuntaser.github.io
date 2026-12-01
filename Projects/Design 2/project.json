@@ -1,0 +1,44 @@
+{
+  "id": "design-02",
+  "number": 2,
+  "category": "design",
+  "title": "Mosque Design",
+  "title_ar": "تصميم مسجد",
+  "location": "Makkah",
+  "area": "880 m²",
+  "description": "A compact mosque design that brings Islamic architectural references into a contemporary setting. The 880 m² site and 350 m² prayer hall are organized to support legible circulation and a calm interior atmosphere. Natural light, balanced massing and a coordinated landscape approach reinforce the building’s spiritual character without relying on excessive ornament.",
+  "description_ar": "مسجد بمساحة مشروع تبلغ 880 م² وقاعة صلاة بمساحة 350 م²، صُمم بلغة معاصرة تستلهم المرجعيات المعمارية الإسلامية. يركز التخطيط على وضوح الحركة وراحة المصلين، مع معالجة متوازنة للكتل والإضاءة الطبيعية والتنسيق الخارجي، بما يعزز الطابع الروحاني للمبنى دون مبالغة في الزخرفة.",
+  "gallery": [
+    {
+      "src": "projects/design-02/images/s018_01.webp",
+      "slide": 18,
+      "caption_en": "Architectural floor plan showing the functional layout and spatial relationships.",
+      "caption_ar": "مخطط معماري يوضح التوزيع الوظيفي والعلاقات بين الفراغات."
+    },
+    {
+      "src": "projects/design-02/images/s019_01.webp",
+      "slide": 19,
+      "caption_en": "Three-dimensional architectural view illustrating the project’s form and visual character.",
+      "caption_ar": "منظور معماري ثلاثي الأبعاد يوضح التكوين والشخصية البصرية للمشروع."
+    },
+    {
+      "src": "projects/design-02/images/s020_01.webp",
+      "slide": 20,
+      "caption_en": "Three-dimensional architectural view illustrating the project’s form and visual character.",
+      "caption_ar": "منظور معماري ثلاثي الأبعاد يوضح التكوين والشخصية البصرية للمشروع."
+    },
+    {
+      "src": "projects/design-02/images/s021_01.webp",
+      "slide": 21,
+      "caption_en": "Three-dimensional architectural view illustrating the project’s form and visual character.",
+      "caption_ar": "منظور معماري ثلاثي الأبعاد يوضح التكوين والشخصية البصرية للمشروع."
+    }
+  ],
+  "source_slides": [
+    16,
+    21
+  ],
+  "status": "Design portfolio",
+  "notes": "",
+  "gallery_count": 4
+}
