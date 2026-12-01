@@ -1,0 +1,74 @@
+{
+  "id": "design-03",
+  "number": 3,
+  "category": "design",
+  "title": "Commercial & Administrative Development",
+  "title_ar": "مجمع تجاري وإداري",
+  "location": "Salalah, Oman",
+  "area": "34,950 m²",
+  "description": "A 34,950 m² mixed-use development bringing together two shopping mall buildings, two administrative office buildings, a café and a restaurant. The master composition coordinates different building functions through connected open spaces and clear pedestrian movement. A consistent contemporary architectural language ties the separate components together while allowing each use to retain its own identity.",
+  "description_ar": "تطوير تجاري وإداري على مساحة 34,950 م² في صلالة، يضم مبنيين للمراكز التجارية ومبنيين للمكاتب الإدارية، إضافة إلى مبنى للمقهى وآخر للمطعم. ينظم التكوين العام العلاقة بين الوظائف المختلفة عبر فراغات مفتوحة ومسارات حركة واضحة، مع لغة معمارية معاصرة موحدة تمنح المشروع ترابطاً بصرياً وتحافظ في الوقت نفسه على خصوصية كل مكوّن.",
+  "gallery": [
+    {
+      "src": "projects/design-03/images/s024_01.webp",
+      "slide": 24,
+      "caption_en": "Ground-floor plan showing the arrangement of spaces and circulation.",
+      "caption_ar": "مخطط الدور الأرضي موضحاً توزيع الفراغات ومسارات الحركة."
+    },
+    {
+      "src": "projects/design-03/images/s025_01.webp",
+      "slide": 25,
+      "caption_en": "First-floor plan showing the spatial arrangement and access.",
+      "caption_ar": "مخطط الدور الأول موضحاً توزيع الفراغات ومداخل الوصول."
+    },
+    {
+      "src": "projects/design-03/images/s026_01.webp",
+      "slide": 26,
+      "caption_en": "Three-dimensional architectural view illustrating the project’s form and visual character.",
+      "caption_ar": "منظور معماري ثلاثي الأبعاد يوضح التكوين والشخصية البصرية للمشروع."
+    },
+    {
+      "src": "projects/design-03/images/s027_01.webp",
+      "slide": 27,
+      "caption_en": "Three-dimensional architectural view illustrating the project’s form and visual character.",
+      "caption_ar": "منظور معماري ثلاثي الأبعاد يوضح التكوين والشخصية البصرية للمشروع."
+    },
+    {
+      "src": "projects/design-03/images/s028_01.webp",
+      "slide": 28,
+      "caption_en": "Three-dimensional architectural view illustrating the project’s form and visual character.",
+      "caption_ar": "منظور معماري ثلاثي الأبعاد يوضح التكوين والشخصية البصرية للمشروع."
+    },
+    {
+      "src": "projects/design-03/images/s029_01.webp",
+      "slide": 29,
+      "caption_en": "Three-dimensional architectural view illustrating the project’s form and visual character. View 1.",
+      "caption_ar": "منظور معماري ثلاثي الأبعاد يوضح التكوين والشخصية البصرية للمشروع. — الصورة 1."
+    },
+    {
+      "src": "projects/design-03/images/s029_02.webp",
+      "slide": 29,
+      "caption_en": "Three-dimensional architectural view illustrating the project’s form and visual character. View 2.",
+      "caption_ar": "منظور معماري ثلاثي الأبعاد يوضح التكوين والشخصية البصرية للمشروع. — الصورة 2."
+    },
+    {
+      "src": "projects/design-03/images/s030_01.webp",
+      "slide": 30,
+      "caption_en": "Three-dimensional architectural view illustrating the project’s form and visual character.",
+      "caption_ar": "منظور معماري ثلاثي الأبعاد يوضح التكوين والشخصية البصرية للمشروع."
+    },
+    {
+      "src": "projects/design-03/images/s031_01.webp",
+      "slide": 31,
+      "caption_en": "Three-dimensional architectural view illustrating the project’s form and visual character.",
+      "caption_ar": "منظور معماري ثلاثي الأبعاد يوضح التكوين والشخصية البصرية للمشروع."
+    }
+  ],
+  "source_slides": [
+    22,
+    31
+  ],
+  "status": "Design portfolio",
+  "notes": "",
+  "gallery_count": 9
+}
