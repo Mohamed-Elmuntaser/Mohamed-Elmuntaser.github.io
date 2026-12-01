@@ -1,0 +1,44 @@
+{
+  "id": "design-05",
+  "number": 5,
+  "category": "design",
+  "title": "Drive-Through Retail Complex",
+  "title_ar": "مجمع تجاري بنظام المرور بالسيارة",
+  "location": "Makkah – Al-Awali District",
+  "area": "3,000 m²",
+  "description": "A 3,000 m² drive-through retail concept formed by six commercial units arranged in a distinctive cylindrical architectural composition. Curved glazed façades and contemporary timber-inspired details establish a recognizable identity, while outdoor circulation, parking and landscaped areas are planned to support convenient customer access and a comfortable dining experience.",
+  "description_ar": "مفهوم لمجمع تجاري بنظام المرور بالسيارة على مساحة 3,000 م² في حي العوالي بمكة، يتكون من ست وحدات تجارية ضمن تكوين معماري أسطواني مميز. تجمع الواجهات بين الزجاج والتفاصيل المستوحاة من الخشب لتكوين هوية واضحة، مع تنظيم الحركة الخارجية ومواقف السيارات والمساحات المزروعة بما يسهل وصول العملاء ويعزز تجربة الاستخدام.",
+  "gallery": [
+    {
+      "src": "projects/design-05/images/s040_01.webp",
+      "slide": 40,
+      "caption_en": "Ground-floor plan showing the arrangement of spaces and circulation.",
+      "caption_ar": "مخطط الدور الأرضي موضحاً توزيع الفراغات ومسارات الحركة."
+    },
+    {
+      "src": "projects/design-05/images/s041_01.webp",
+      "slide": 41,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-05/images/s042_01.webp",
+      "slide": 42,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-05/images/s043_01.webp",
+      "slide": 43,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    }
+  ],
+  "source_slides": [
+    38,
+    43
+  ],
+  "status": "Design portfolio",
+  "notes": "",
+  "gallery_count": 4
+}
