@@ -1,0 +1,44 @@
+{
+  "id": "design-04",
+  "number": 4,
+  "category": "design",
+  "title": "Commercial Building",
+  "title_ar": "مبنى تجاري",
+  "location": "Makkah",
+  "area": "600 m²",
+  "description": "A two-storey commercial building on a 600 m² project area, accommodating four retail units on each floor, each supported by independent storage. The plan prioritizes straightforward access and efficient circulation between units. Glass frontage gives the shops visibility, while integrated planting softens the elevation and adds a more welcoming street presence.",
+  "description_ar": "مبنى تجاري من دورين بمساحة مشروع تبلغ 600 م²، يضم أربعة محلات في كل دور، مع مساحة تخزين مستقلة لكل وحدة. يعتمد التخطيط على سهولة الوصول ووضوح الحركة بين المحلات، بينما تتيح الواجهات الزجاجية إبراز الأنشطة التجارية، وتضيف عناصر الزراعة المدمجة لمسة أكثر ترحيباً إلى الواجهة المطلة على الشارع.",
+  "gallery": [
+    {
+      "src": "projects/design-04/images/s034_01.webp",
+      "slide": 34,
+      "caption_en": "Exterior architectural rendering of the commercial building, showing its façade and retail frontage.",
+      "caption_ar": "منظور خارجي للمبنى التجاري يوضح الواجهة والواجهة المخصصة للأنشطة والمحلات."
+    },
+    {
+      "src": "projects/design-04/images/s035_01.webp",
+      "slide": 35,
+      "caption_en": "Exterior architectural rendering of the commercial building, showing its façade and retail frontage.",
+      "caption_ar": "منظور خارجي للمبنى التجاري يوضح الواجهة والواجهة المخصصة للأنشطة والمحلات."
+    },
+    {
+      "src": "projects/design-04/images/s036_01.webp",
+      "slide": 36,
+      "caption_en": "Exterior architectural rendering of the commercial building, showing its façade and retail frontage.",
+      "caption_ar": "منظور خارجي للمبنى التجاري يوضح الواجهة والواجهة المخصصة للأنشطة والمحلات."
+    },
+    {
+      "src": "projects/design-04/images/s037_01.webp",
+      "slide": 37,
+      "caption_en": "Exterior architectural rendering of the commercial building, showing its façade and retail frontage.",
+      "caption_ar": "منظور خارجي للمبنى التجاري يوضح الواجهة والواجهة المخصصة للأنشطة والمحلات."
+    }
+  ],
+  "source_slides": [
+    32,
+    37
+  ],
+  "status": "Design portfolio",
+  "notes": "",
+  "gallery_count": 4
+}
